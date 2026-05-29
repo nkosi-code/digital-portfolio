@@ -33,7 +33,7 @@ function Contact() {
        };
 
        console.log(templateParams);
-         emailjs.send('service_ryeit7o', 'template_j767fia', templateParams, 'SO79ffyTrfnFVg-6e').then(
+         emailjs.send('service_password', 'template_password', templateParams, 'key').then(
          (response) => {
            console.log('SUCCESS!', response.status, response.text);
          },
